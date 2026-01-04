@@ -1,0 +1,10 @@
+{
+  "name": "drag-child",
+  "version": "1.0.0",
+  "description": "A Simple drag drop actives.",
+  "main": "src/dragChild.js",
+  "type": "module",
+  "keywords": ["drag", "drop", "sortable", "js"],
+  "author": "Ridip Goswami",
+  "license": "MIT"
+}
