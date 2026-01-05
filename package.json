@@ -6,5 +6,16 @@
   "type": "module",
   "keywords": ["drag", "drop", "sortable", "js"],
   "author": "Ridip Goswami",
-  "license": "MIT"
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ridipblog/dragChild.git"
+  },
+
+  "bugs": {
+    "url": "https://github.com/ridipblog/dragChild/issues"
+  },
+
+  "homepage": "https://github.com/ridipblog/dragChild#readme"
+
 }
