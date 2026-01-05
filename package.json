@@ -1,6 +1,6 @@
 {
   "name": "drag-child",
-  "version": "1.0.0",
+  "version": "1.0.2",
   "description": "A Simple drag drop actives.",
   "main": "src/dragChild.js",
   "type": "module",
